@@ -1,0 +1,5 @@
+/* responsive.css - mobile adjustments */
+@media (max-width:600px){
+  .container{padding:0.75rem}
+  .site-header nav a{display:inline-block;margin-left:0.5rem}
+}
